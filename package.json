@@ -1,0 +1,56 @@
+{
+  "name": "@longevity-standards/legal-rules",
+  "version": "1.0.0",
+  "description": "Open jurisdictional rule sets for longevity / preventive-health platforms (US, UK, EU, AU, CA, BR, IN). Encodes intervention legality, claim-making rules, lab-licensure constraints, and consent requirements as machine-readable YAML.",
+  "license": "MIT",
+  "author": "Kryst Investments LLC",
+  "homepage": "https://github.com/Kryst-Investments-LLC/longevity-legal-rules",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kryst-Investments-LLC/longevity-legal-rules.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kryst-Investments-LLC/longevity-legal-rules/issues"
+  },
+  "keywords": [
+    "longevity",
+    "preventive-health",
+    "compliance",
+    "jurisdiction",
+    "legal-rules",
+    "healthtech",
+    "regulatory"
+  ],
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./schema": "./schemas/legal-rule.schema.json",
+    "./rules/*": "./rules/*.yml"
+  },
+  "files": [
+    "rules/",
+    "schemas/",
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE",
+    "CHARTER.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "validate": "pwsh ./tools/validate-legal-rules.ps1"
+  },
+  "dependencies": {
+    "yaml": "^2.5.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
